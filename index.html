@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VICK VIT MIS FACULTY REVIEWS & Chatbot System</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'vick-blue': {
+              DEFAULT: '#004AAD',
+              'hover': '#0059C1',
+            },
+            'vick-light-gray': '#F6F6F6',
+            'vick-dark-gray': '#212121',
+            'vick-medium-gray': '#757575',
+            'vick-accent-violet': '#6C63FF',
+            'vick-green': '#2E7D32',
+            'vick-red': '#E53935',
+          },
+          animation: {
+            'fade-in-out': 'fadeInOut 3s ease-in-out forwards',
+          },
+          keyframes: {
+            fadeInOut: {
+              '0%, 100%': { opacity: '0', transform: 'translateY(-20px)' },
+              '10%, 90%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+  
+  
+  
+  <script src="/app.js" defer></script>
+</body>
+</html>
